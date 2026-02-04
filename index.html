@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yogita Bhandari | Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=Sora:wght@600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Scroll Progress -->
+    <div class="scroll-progress">
+      <div class="scroll-bar" id="scrollBar"></div>
+    </div>
+
+    <!-- Cursor Glow -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navbar -->
+    <header class="header glass">
+      <nav class="nav container">
+        <a href="#home" class="logo">
+          <span class="logo-dot"></span> Yogita
+        </a>
+
+        <ul class="nav-links glass" id="navLinks">
+          <li><a class="nav-link active" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#github">GitHub</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button class="icon-btn" id="themeToggle" aria-label="Toggle Theme">
+            Light
+          </button>
+          <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu">
+            Menu
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section id="home" class="hero container section">
+        <div class="hero-left reveal">
+          <p class="badge glass glow-border">AI/ML Portfolio</p>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Yogita Bhandari</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            <span class="typing-text" id="typingText"></span>
+            <span class="typing-cursor">|</span>
+          </p>
+
+          <p class="hero-desc">
+            ML student who builds reliable models, evaluates them rigorously, and communicates results clearly.
+          </p>
+
+          <div class="hero-btns">
+            <a href="#projects" class="btn btn-primary magnetic">View Projects</a>
+            <a href="#contact" class="btn btn-secondary glass magnetic"
+              >Contact Me</a
+            >
+          </div>
+
+          <div class="mini-stats">
+            <div class="stat glass tilt-card glow-border">
+              <p class="stat-num">Focus</p>
+              <p class="stat-text">ML fundamentals</p>
+            </div>
+            <div class="stat glass tilt-card glow-border">
+              <p class="stat-num">Learning</p>
+              <p class="stat-text">Deep learning</p>
+            </div>
+            <div class="stat glass tilt-card glow-border">
+              <p class="stat-num">Strength</p>
+              <p class="stat-text">Clean UI work</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right reveal">
+          <div class="profile-card glass tilt-card glow-border">
+            <div class="shine"></div>
+            <div class="profile-circle">
+              <img
+                class="profile-image"
+                src="assets/profile.jpeg"
+                alt="Yogita Bhandari"
+              />
+            </div>
+            <h3>Yogita Bhandari</h3>
+            <p class="muted">ML projects · DL foundations · Web demos</p>
+
+            <div class="profile-tags">
+              <span class="tag">ML</span>
+              <span class="tag">DL</span>
+              <span class="tag">Web</span>
+            </div>
+
+            <a class="btn btn-primary w-full magnetic" href="#contact">Connect</a>
+          </div>
+        </div>
+      </section>
+
+      <div class="divider container"></div>
+
+      <!-- Highlights -->
+      <section id="highlights" class="container section">
+        <div class="section-head reveal">
+          <h2 class="section-title">Highlights</h2>
+          <p class="section-subtitle">Measurable wins I can stand behind.</p>
+        </div>
+
+        <div class="grid-3 reveal">
+          <div class="glass card tilt-card glow-border">
+            <div class="shine"></div>
+            <h3>Project Impact</h3>
+            <p class="muted">Add a metric (e.g., accuracy, F1, RMSE).</p>
+            <span class="pill">Metric</span>
+          </div>
+          <div class="glass card tilt-card glow-border">
+            <div class="shine"></div>
+            <h3>Efficiency</h3>
+            <p class="muted">Add a result (e.g., reduced time or cost).</p>
+            <span class="pill">Result</span>
+          </div>
+          <div class="glass card tilt-card glow-border">
+            <div class="shine"></div>
+            <h3>Delivery</h3>
+            <p class="muted">Add a delivery win (e.g., demos built or users).</p>
+            <span class="pill">Outcome</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="divider container"></div>
+
+      <!-- About -->
+      <section id="about" class="container section">
+        <div class="section-head reveal">
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">A concise, professional overview.</p>
+        </div>
+
+        <div class="about-grid reveal">
+          <div class="glass card tilt-card glow-border">
+            <div class="shine"></div>
+            <h3>Hello!</h3>
+            <p class="muted">
+              I’m Yogita, a 4th‑semester student at <b>MNNIT Allahabad</b> focused
+              on <b>machine learning</b> and building a strong base in
+              <b>deep learning</b>. I prefer practical work: small, testable
+              models, clear evaluation, and simple demos that communicate
+              results.
+            </p>
+          </div>
+
+          <div class="glass card tilt-card glow-border">
+            <div class="shine"></div>
+            <h3>Currently building</h3>
+            <ul class="list">
+              <li>End‑to‑end ML mini projects with clear evaluation</li>
+              <li>Deep learning fundamentals with focused practice</li>
+              <li>Minimal, readable demos and write‑ups</li>
+              <li>Consistent DSA practice</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <div class="divider container"></div>
+
+      <!-- Skills -->
+      <section id="skills" class="container section">
+        <div class="section-head reveal">
+          <h2 class="section-title">Skills</h2>
+          <p class="section-subtitle">
+            A realistic snapshot of what I use and practice.
+          </p>
+        </div>
+
+        <div class="grid-3 reveal">
+          <div class="skill glass card tilt-card glow-border">
+            <div class="shine"></div>
+            <h3>Machine Learning</h3>
+            <p class="muted">Supervised, unsupervised, evaluation</p>
+            <span class="pill">Solid base</span>
+          </div>
+
+          <div class="skill glass card tilt-card glow-border">
+            <div class="shine"></div>
+            <h3>Deep Learning</h3>
+            <p class="muted">Neural nets, CNNs, fundamentals</p>
+            <span class="pill">Building</span>
+          </div>
+
+          <div class="skill glass card tilt-card glow-border">
+            <div class="shine"></div>
+            <h3>Python (for ML)</h3>
+            <p class="muted">ML coding, notebooks, experiments</p>
+            <span class="pill">Comfortable</span>
+          </div>
+
+          <div class="skill glass card tilt-card glow-border">
+            <div class="shine"></div>
+            <h3>DSA</h3>
+            <p class="muted">Consistent problem solving</p>
+            <span class="pill">Routine</span>
+          </div>
+
+          <div class="skill glass card tilt-card glow-border">
+            <div class="shine"></div>
+            <h3>Web Development</h3>
+            <p class="muted">HTML, CSS, JavaScript</p>
+            <span class="pill">Solid</span>
+          </div>
+
+          <div class="skill glass card tilt-card glow-border">
+            <div class="shine"></div>
+            <h3>Git and GitHub</h3>
+            <p class="muted">Version control and collaboration</p>
+            <span class="pill">Solid</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="divider container"></div>
+
+      <!-- Projects -->
+      <section id="projects" class="container section">
+        <div class="section-head reveal">
+          <h2 class="section-title">Projects</h2>
+          <p class="section-subtitle">
+            Selected projects with clear scope and evaluation.
+          </p>
+        </div>
+
+        <div class="grid-3 reveal">
+          <div class="project-3d glass tilt-card glow-border">
+            <div class="shine"></div>
+            <div class="project-thumb thumb-ml">
+              <div class="project-overlay">
+                <p>Machine Learning</p>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Machine Learning Project</h3>
+              <p class="muted">
+                End‑to‑end ML workflow with data prep and evaluation.
+              </p>
+              <div class="badges">
+                <span class="badge-2">Python</span>
+                <span class="badge-2">Model</span>
+                <span class="badge-2">ML</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-3d glass tilt-card glow-border">
+            <div class="shine"></div>
+            <div class="project-thumb thumb-dl">
+              <div class="project-overlay">
+                <p>Deep Learning</p>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Deep Learning Project</h3>
+              <p class="muted">Focused deep learning experiments in progress.</p>
+              <div class="badges">
+                <span class="badge-2">CNN</span>
+                <span class="badge-2">NN</span>
+                <span class="badge-2">DL</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-3d glass tilt-card glow-border">
+            <div class="shine"></div>
+            <div class="project-thumb thumb-omni">
+              <div class="project-overlay">
+                <p>AI + Web</p>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>OmniBot</h3>
+              <p class="muted">A clean multi‑tool AI chatbot interface.</p>
+              <div class="badges">
+                <span class="badge-2">Frontend</span>
+                <span class="badge-2">AI Tools</span>
+                <span class="badge-2">Web</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="divider container"></div>
+
+      <!-- GitHub -->
+      <section id="github" class="container section">
+        <div class="section-head reveal">
+          <h2 class="section-title">GitHub</h2>
+          <p class="section-subtitle">Code, experiments, and careful iteration.</p>
+        </div>
+
+        <div class="glass card reveal github-card tilt-card glow-border">
+          <div class="shine"></div>
+          <div>
+            <h3>Explore my GitHub</h3>
+            <p class="muted">Projects, experiments, and portfolio code.</p>
+          </div>
+          <a
+            class="btn btn-primary magnetic"
+            href="https://github.com/YogitaBhandari09"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Visit GitHub</a
+          >
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="container section">
+        <div class="section-head reveal">
+          <h2 class="section-title">Contact</h2>
+          <p class="section-subtitle">
+            Open to internships, collaborations, and meaningful projects.
+          </p>
+        </div>
+
+        <div class="contact-grid reveal">
+          <form id="contactForm" class="glass card tilt-card glow-border">
+            <div class="shine"></div>
+            <h3>Send a message</h3>
+
+            <label class="label">Name</label>
+            <input type="text" id="name" placeholder="Your name" />
+
+            <label class="label">Email</label>
+            <input type="email" id="email" placeholder="your@email.com" />
+
+            <label class="label">Message</label>
+            <textarea
+              id="message"
+              rows="5"
+              placeholder="Write your message..."
+            ></textarea>
+
+            <button class="btn btn-primary w-full magnetic" type="submit">
+              Send Message
+            </button>
+            <p class="form-hint muted">
+              (Frontend-only form. You can connect EmailJS later.)
+            </p>
+          </form>
+
+          <div class="glass card tilt-card glow-border">
+            <div class="shine"></div>
+            <h3>Connect with me</h3>
+            <p class="muted">Email: <b>yogitabhandari0901@gmail.com</b></p>
+            <p class="muted">
+              LinkedIn: <b>linkedin.com/in/yogita-bhandari-9a632727a/</b>
+            </p>
+
+            <div class="socials">
+              <a
+                class="social-btn glass magnetic"
+                href="https://github.com/YogitaBhandari09"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub</a
+              >
+              <a
+                class="social-btn glass magnetic"
+                href="https://www.linkedin.com/in/yogita-bhandari-9a632727a/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >LinkedIn</a
+              >
+              <a
+                class="social-btn glass magnetic"
+                href="https://leetcode.com/u/Yogita_Bhandari/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >LeetCode</a
+              >
+              <a class="social-btn glass magnetic" href="mailto:yogitabhandari0901@gmail.com"
+                >Email</a
+              >
+            </div>
+
+            <!-- <div class="tip glass glow-border">
+              Tip: Replace the # links with your real links anytime.
+            </div> -->
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer glass">
+      <div class="container footer-inner">
+        <p>(c) <span id="year"></span> Yogita Bhandari - Built with care</p>
+        <div class="footer-links">
+          <a href="#home">Top</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Toast -->
+    <div class="toast glass glow-border" id="toast">
+      Message Sent Successfully!
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
+
+
+
+
